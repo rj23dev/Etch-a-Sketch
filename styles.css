@@ -1,0 +1,47 @@
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    height: 800px;
+    width: 800px;
+    border: 8px solid black;
+    margin: auto;
+}
+
+#wrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 816px;
+    margin: 10px auto;
+}
+
+#newGrid, #reset {
+    padding: 4px;
+    background-color: peachpuff;
+    border-color: lightgrey;
+    border-radius: 4px;
+    color: #91351c;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#newGrid:hover, #reset:hover{
+    background-color: cornflowerblue;
+    color: white;
+
+}
+
+.p-wrapper{
+    text-align: center;
+}
+
+p{
+  display: inline-block;
+  text-align: center;
+  color: red;
+  font-weight: 900;
+  background-color: aquamarine;
+  padding: 4px 8px;
+  border: 2px solid gray;
+  border-radius: 4px;
+}
+

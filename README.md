@@ -46,7 +46,7 @@ Users can generate a grid, hover over squares to draw with random colors, reset 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/etch-a-sketch.git
+   git clone https://github.com/rj23dev/Etch-a-Sketch.git
 2. Open index.html in your browser.
 
 3. Click:
